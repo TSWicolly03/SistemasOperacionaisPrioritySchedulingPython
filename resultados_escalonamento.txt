@@ -1,0 +1,30 @@
+Priority Scheduling (Não-Preemptivo)
+Ordem de Execução: P1 -> P2 -> P4 -> P5 -> P3
+Gantt: [0-5] P1 | [5-8] P2 | [8-14] P4 | [14-22] P5 | [22-30] P3
+
+Processo | Espera | Retorno | Conclusão
+     P1 |      0 |       5 |         5
+     P2 |      3 |       6 |         8
+     P3 |     18 |      26 |        30
+     P4 |      3 |       9 |        14
+     P5 |      3 |      11 |        22
+
+Tempo Médio de Espera: 5.40
+Tempo Médio de Retorno: 11.40
+-------
+
+Priority Scheduling (Preemptivo)
+Ordem de Execução: P1 -> P2 -> P1 -> P4 -> P5 -> P4 -> P3
+Gantt: [0-2] P1 | [2-5] P2 | [5-8] P1 | [8-11] P4 | [11-19] P5 | [19-22] P4 | [22-30] P3
+
+Processo | Espera | Retorno | Conclusão
+     P1 |      3 |       8 |         8
+     P2 |      0 |       3 |         5
+     P3 |     18 |      26 |        30
+     P4 |     11 |      17 |        22
+     P5 |      0 |       8 |        19
+
+Tempo Médio de Espera: 6.40
+Tempo Médio de Retorno: 12.40
+-------
+
